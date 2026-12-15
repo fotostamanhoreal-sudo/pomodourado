@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Planner Pomodoro para imprimir</title>
+<meta name="description" content="Planner Pomodoro para imprimir. Material gratuito para uso pessoal.">
+<meta name="robots" content="index, follow">
+<style>
+:root { color-scheme: light; }
+* { box-sizing: border-box; }
+body { margin: 0; font: 17px/1.5 Georgia, "Iowan Old Style", serif; color: #1c1915; background: #f6f3ec; }
+main { max-width: 42rem; margin: 0 auto; padding: 1.5rem 1.2rem 3rem; }
+h1 { font-size: 2rem; line-height: 1.15; margin: 0.2rem 0 0.6rem; }
+h2 { font-size: 1.15rem; margin: 1.4rem 0 0.4rem; }
+.kicker { font: 600 0.72rem/1.2 system-ui, sans-serif; letter-spacing: .08em; text-transform: uppercase; color: #6b4e2e; }
+.card { background: #fff; border: 1px solid #e4dccb; border-radius: 14px; padding: 0.9rem 1rem; margin: 0.7rem 0; }
+ol, ul { padding-left: 1.2rem; }
+li { margin: 0.35rem 0; }
+table { width: 100%; border-collapse: collapse; font: 15px/1.4 system-ui, sans-serif; }
+th, td { border: 1px solid #e4dccb; padding: 0.45rem 0.5rem; text-align: left; vertical-align: top; }
+th { background: #f3eee4; }
+.box { height: 2.2rem; }
+.note, footer { font: 0.85rem/1.45 system-ui, sans-serif; color: #5c564c; }
+a { color: #6b4e2e; }
+.noprint { margin-top: 1rem; }
+button, .btn { font: 600 0.95rem/1 system-ui, sans-serif; background: #1c1915; color: #fff; border: 0; border-radius: 999px; padding: 0.7rem 1rem; text-decoration: none; display: inline-block; }
+@media print {
+  body { background: #fff; }
+  .noprint { display: none !important; }
+  .card { break-inside: avoid; }
+}
+</style>
+</head>
+<body>
+<main>
+<p class="kicker">pomodourado</p>
+<h1>Planner Pomodoro para imprimir</h1>
+
+<p>Um ciclo é 25 minutos de uma tarefa só e 5 minutos de pausa. Depois de quatro ciclos, pare 15 a 30 minutos. O dia cabe em oito ciclos. O resto fica para amanhã.</p>
+<div class="card">
+<p><strong>Data</strong> ______ &nbsp; <strong>A única tarefa que importa hoje</strong> ______________________________</p>
+<table>
+<tr><th>#</th><th>Tarefa deste ciclo</th><th>25 min</th><th>Pausa</th><th>Interrupção (anote e volte)</th></tr>
+<tr><td>1</td><td class='box'></td><td class='box'></td><td>5 min</td><td class='box'></td></tr><tr><td>2</td><td class='box'></td><td class='box'></td><td>5 min</td><td class='box'></td></tr><tr><td>3</td><td class='box'></td><td class='box'></td><td>5 min</td><td class='box'></td></tr><tr><td>4</td><td class='box'></td><td class='box'></td><td>15–30 min</td><td class='box'></td></tr><tr><td>5</td><td class='box'></td><td class='box'></td><td>5 min</td><td class='box'></td></tr><tr><td>6</td><td class='box'></td><td class='box'></td><td>5 min</td><td class='box'></td></tr><tr><td>7</td><td class='box'></td><td class='box'></td><td>5 min</td><td class='box'></td></tr><tr><td>8</td><td class='box'></td><td class='box'></td><td>5 min</td><td class='box'></td></tr>
+</table>
+</div>
+<div class="card">
+<h2>Fechamento do dia</h2>
+<p>O que terminou: ______________________________________</p>
+<p>O que ficou, e por quê: ______________________________________</p>
+<p>A primeira tarefa de amanhã: ______________________________________</p>
+</div>
+
+<p class="noprint"><button type="button" onclick="print()">Imprimir ou salvar em PDF</button></p>
+<p class="note">Conteúdo educativo de Guilherme Morais do Nascimento. Não substitui norma técnica, bula, parecer clínico nem contrato. <a href="https://pomodourado-netlify.netlify.app/">Voltar ao site</a>.</p>
+</main>
+</body>
+</html>

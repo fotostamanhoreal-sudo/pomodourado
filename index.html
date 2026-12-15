@@ -36,11 +36,157 @@ footer{border-top:1px solid var(--line);margin-top:64px;padding:28px 0 40px;font
 <section id="captura" class="card">
 <h3>Planner Pomodoro gratuito</h3>
 <p>Receba o modelo para imprimir ou usar no celular.</p>
-<form action="https://formspree.io/f/mnpprlpo" method="POST">
+<form data-material="<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Materiais para enviar e divulgar</title>
+<meta name="description" content="Materiais para enviar e divulgar. Material gratuito para uso pessoal.">
+<meta name="robots" content="index, follow">
+<style>
+:root { color-scheme: light; }
+* { box-sizing: border-box; }
+body { margin: 0; font: 17px/1.5 Georgia, "Iowan Old Style", serif; color: #1c1915; background: #f6f3ec; }
+main { max-width: 42rem; margin: 0 auto; padding: 1.5rem 1.2rem 3rem; }
+h1 { font-size: 2rem; line-height: 1.15; margin: 0.2rem 0 0.6rem; }
+h2 { font-size: 1.15rem; margin: 1.4rem 0 0.4rem; }
+.kicker { font: 600 0.72rem/1.2 system-ui, sans-serif; letter-spacing: .08em; text-transform: uppercase; color: #6b4e2e; }
+.card { background: #fff; border: 1px solid #e4dccb; border-radius: 14px; padding: 0.9rem 1rem; margin: 0.7rem 0; }
+ol, ul { padding-left: 1.2rem; }
+li { margin: 0.35rem 0; }
+table { width: 100%; border-collapse: collapse; font: 15px/1.4 system-ui, sans-serif; }
+th, td { border: 1px solid #e4dccb; padding: 0.45rem 0.5rem; text-align: left; vertical-align: top; }
+th { background: #f3eee4; }
+.box { height: 2.2rem; }
+.note, footer { font: 0.85rem/1.45 system-ui, sans-serif; color: #5c564c; }
+a { color: #6b4e2e; }
+.noprint { margin-top: 1rem; }
+button, .btn { font: 600 0.95rem/1 system-ui, sans-serif; background: #1c1915; color: #fff; border: 0; border-radius: 999px; padding: 0.7rem 1rem; text-decoration: none; display: inline-block; }
+@media print {
+  body { background: #fff; }
+  .noprint { display: none !important; }
+  .card { break-inside: avoid; }
+}
+</style>
+</head>
+<body>
+<main>
+<p class="kicker">Entrega automática</p>
+<h1>Materiais para enviar e divulgar</h1>
+
+<p>Cada arquivo abre no momento do pedido, no próprio site. O formulário continua avisando você pelo Formspree. Não é lista de e-mail comprada e não dispara mensagem para quem não pediu.</p>
+<div class="card"><h2>Planner</h2><p><a href="planner-pomodoro.html">Planner Pomodoro</a></p></div>
+<div class="card"><h2>Dados de veículo e medida rural</h2><p><a href="ficha-trator.html">Ficha de comparação de tratores</a><br><a href="tabela-rural.html">Tabela de conversão do campo</a></p></div>
+<div class="card"><h2>Estudo</h2>
+<p><a href="checklist-privacidade-neural.html">Checklist de privacidade neural</a><br>
+<a href="checklist-ia-consultorio.html">Checklist de IA no consultório</a><br>
+<a href="relatorio-frota.html">Relatório de frota de robôs</a><br>
+<a href="mapa-marte.html">Mapa de estudo: Marte</a><br>
+<a href="guia-compra-robo.html">Guia de compra de robô</a><br>
+<a href="guia-implantes.html">Guia de implantes neurais</a><br>
+<a href="folha-formulas.html">Folha de fórmulas</a><br>
+<a href="roteiro-programacao.html">Roteiro de programação</a><br>
+<a href="folha-qubit.html">Folha de computação quântica</a></p></div>
+<div class="card noprint"><h2>Texto pronto para divulgar</h2>
+<p>Planner para imprimir, sem aplicativo: https://pomodourado-netlify.netlify.app/</p>
+<p>Fórmulas do ensino médio numa folha: https://fotostamanhoreal-sudo.github.io/For-matem-tica-/</p>
+<p>Programação a partir do zero: https://fotostamanhoreal-sudo.github.io/Site-programa-o-/</p>
+<p>Tratores, com a ficha de comparação: https://tratordata.com.br/</p>
+<p>Conversão de alqueire, saca e hectare: https://conversorrural.com.br/</p>
+</div>
+
+<p class="noprint"><button type="button" onclick="print()">Imprimir ou salvar em PDF</button></p>
+<p class="note">Conteúdo educativo de Guilherme Morais do Nascimento. Não substitui norma técnica, bula, parecer clínico nem contrato. <a href="https://fotostamanhoreal-sudo.github.io/Site-programa-o-/materiais/index.html">Voltar ao site</a>.</p>
+</main>
+
+<script>
+document.querySelectorAll("form[action*='formspree.io']").forEach(function (form) {
+  form.addEventListener("submit", function (e) {
+    e.preventDefault();
+    var btn = form.querySelector("button");
+    if (btn) { btn.disabled = true; btn.textContent = "Enviando…"; }
+    var destino = form.getAttribute("data-material");
+    fetch(form.action, { method: "POST", body: new FormData(form), headers: { Accept: "application/json" } })
+      .catch(function () {})
+      .then(function () { window.location.href = destino; });
+  });
+});
+</script>
+
+</body>
+</html>
+planner-pomodoro.html" action="https://formspree.io/f/mnpprlpo" method="POST">
 <input type="text" name="name" placeholder="Seu nome" required>
 <input type="email" name="email" placeholder="Seu melhor e-mail" required>
 <input type="hidden" name="origem" value="pomodourado.com.br">
 <button class="btn" type="submit">Quero o planner</button>
+<input type="hidden" name="material" value="<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Materiais para enviar e divulgar</title>
+<meta name="description" content="Materiais para enviar e divulgar. Material gratuito para uso pessoal.">
+<meta name="robots" content="index, follow">
+<style>
+:root { color-scheme: light; }
+* { box-sizing: border-box; }
+body { margin: 0; font: 17px/1.5 Georgia, "Iowan Old Style", serif; color: #1c1915; background: #f6f3ec; }
+main { max-width: 42rem; margin: 0 auto; padding: 1.5rem 1.2rem 3rem; }
+h1 { font-size: 2rem; line-height: 1.15; margin: 0.2rem 0 0.6rem; }
+h2 { font-size: 1.15rem; margin: 1.4rem 0 0.4rem; }
+.kicker { font: 600 0.72rem/1.2 system-ui, sans-serif; letter-spacing: .08em; text-transform: uppercase; color: #6b4e2e; }
+.card { background: #fff; border: 1px solid #e4dccb; border-radius: 14px; padding: 0.9rem 1rem; margin: 0.7rem 0; }
+ol, ul { padding-left: 1.2rem; }
+li { margin: 0.35rem 0; }
+table { width: 100%; border-collapse: collapse; font: 15px/1.4 system-ui, sans-serif; }
+th, td { border: 1px solid #e4dccb; padding: 0.45rem 0.5rem; text-align: left; vertical-align: top; }
+th { background: #f3eee4; }
+.box { height: 2.2rem; }
+.note, footer { font: 0.85rem/1.45 system-ui, sans-serif; color: #5c564c; }
+a { color: #6b4e2e; }
+.noprint { margin-top: 1rem; }
+button, .btn { font: 600 0.95rem/1 system-ui, sans-serif; background: #1c1915; color: #fff; border: 0; border-radius: 999px; padding: 0.7rem 1rem; text-decoration: none; display: inline-block; }
+@media print {
+  body { background: #fff; }
+  .noprint { display: none !important; }
+  .card { break-inside: avoid; }
+}
+</style>
+</head>
+<body>
+<main>
+<p class="kicker">Entrega automática</p>
+<h1>Materiais para enviar e divulgar</h1>
+
+<p>Cada arquivo abre no momento do pedido, no próprio site. O formulário continua avisando você pelo Formspree. Não é lista de e-mail comprada e não dispara mensagem para quem não pediu.</p>
+<div class="card"><h2>Planner</h2><p><a href="planner-pomodoro.html">Planner Pomodoro</a></p></div>
+<div class="card"><h2>Dados de veículo e medida rural</h2><p><a href="ficha-trator.html">Ficha de comparação de tratores</a><br><a href="tabela-rural.html">Tabela de conversão do campo</a></p></div>
+<div class="card"><h2>Estudo</h2>
+<p><a href="checklist-privacidade-neural.html">Checklist de privacidade neural</a><br>
+<a href="checklist-ia-consultorio.html">Checklist de IA no consultório</a><br>
+<a href="relatorio-frota.html">Relatório de frota de robôs</a><br>
+<a href="mapa-marte.html">Mapa de estudo: Marte</a><br>
+<a href="guia-compra-robo.html">Guia de compra de robô</a><br>
+<a href="guia-implantes.html">Guia de implantes neurais</a><br>
+<a href="folha-formulas.html">Folha de fórmulas</a><br>
+<a href="roteiro-programacao.html">Roteiro de programação</a><br>
+<a href="folha-qubit.html">Folha de computação quântica</a></p></div>
+<div class="card noprint"><h2>Texto pronto para divulgar</h2>
+<p>Planner para imprimir, sem aplicativo: https://pomodourado-netlify.netlify.app/</p>
+<p>Fórmulas do ensino médio numa folha: https://fotostamanhoreal-sudo.github.io/For-matem-tica-/</p>
+<p>Programação a partir do zero: https://fotostamanhoreal-sudo.github.io/Site-programa-o-/</p>
+<p>Tratores, com a ficha de comparação: https://tratordata.com.br/</p>
+<p>Conversão de alqueire, saca e hectare: https://conversorrural.com.br/</p>
+</div>
+
+<p class="noprint"><button type="button" onclick="print()">Imprimir ou salvar em PDF</button></p>
+<p class="note">Conteúdo educativo de Guilherme Morais do Nascimento. Não substitui norma técnica, bula, parecer clínico nem contrato. <a href="https://fotostamanhoreal-sudo.github.io/Site-programa-o-/materiais/index.html">Voltar ao site</a>.</p>
+</main>
+</body>
+</html>
+planner-pomodoro.html">
 </form>
 <label class="consent"><input type="checkbox" required style="flex:0 0 auto"> Concordo em receber e-mails e li a política de privacidade (LGPD).</label>
 </section>
